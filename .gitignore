@@ -1,0 +1,80 @@
+# Entorno y configuraciones sensibles
+.env
+.env.backup
+.env.production
+.env.local
+.env.*.local
+
+# Dependencias de PHP
+/vendor/
+node_modules/
+
+# IDE y archivos del sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.sublime-*
+*.swp
+*.swo
+
+# Logs y caché
+/storage/*.log
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/testing/
+/storage/framework/views/
+/bootstrap/cache/
+
+# Composer
+composer.phar
+composer.lock
+
+# NPM
+package-lock.json
+yarn.lock
+
+# Tests
+coverage
+*.xml
+.phpunit.result.cache
+
+# Archivos temporales
+*.tmp
+*.temp
+*.cache
+
+# Seguridad - Archivos que nunca deben subirse
+*.key
+*.pem
+*.crt
+*.p12
+secrets/
+.credentials/
+.env.encrypted
+
+# Laravel específico
+public/storage
+.storage
+homestead.yaml
+Homestead.json
+.env.testing
+
+# PHPUnit
+.phpunit.cache
+
+# Laravel Sail
+docker-compose.override.yml
+
+# MacOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+*.pid
